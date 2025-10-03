@@ -76,7 +76,7 @@ public class MainActivity extends AppCompatActivity {
                     public void onClick(View view) {
                        String komunikat = edittextImieNazwisko.getText().toString()
                                +", "+editTextCzas.getText().toString()
-                               +","+zwierze;
+                               +", "+zwierze;
                         Toast.makeText(MainActivity.this, komunikat, Toast.LENGTH_SHORT).show();
                     }
                 }
